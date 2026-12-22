@@ -16,7 +16,7 @@ write_rootfs_config() {
     case "$audio" in socket|tcp|none) ;; *) return 1 ;; esac
     case "$docker_enabled:$gpu_enabled" in true:true|true:false|false:true|false:false) ;; *) return 1 ;; esac
     case "$zh_tz_enabled" in true|false) ;; *) return 1 ;; esac
-    [[ "$backend" == x11 && "$audio" == socket ]] && pulse=1
+    [[ "$audio" == socket ]] && pulse=1
     [[ "$desktop" == kde || "$desktop" == kde-mobile ]] && userns=1
     [[ "$gpu_enabled" == true ]] && gpu=1
 

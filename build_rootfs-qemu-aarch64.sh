@@ -107,7 +107,7 @@ fi
 if [[ "$DISPLAY_BACKEND" == x11 && ( "$PREFIX" == Fedora-45 || "$PREFIX" == Arch ) && "$DESKTOP" == kde ]]; then
   DISPLAY_BACKEND="anland-wayland"
 fi
-if [[ "$DISPLAY_BACKEND" == anland-wayland || "$DISPLAY_BACKEND" == zygone-wayland ]]; then
+if [[ "$DISPLAY_BACKEND" == anland-wayland ]]; then
   PulseAudio="none"
 fi
 ANLAND_PACKAGE_FAMILY="$(anland_package_family "$DESKTOP" "$DISPLAY_BACKEND" || true)"

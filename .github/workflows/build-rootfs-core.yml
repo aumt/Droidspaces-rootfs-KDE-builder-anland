@@ -280,7 +280,7 @@ jobs:
             fi
 
             PULSE_AUDIO="$PULSEAUDIO_INPUT"
-            if [ "$DISPLAY_BACKEND" = "anland-wayland" ] || [ "$DISPLAY_BACKEND" = "zygone-wayland" ]; then
+            if [ "$DISPLAY_BACKEND" = "anland-wayland" ]; then
               PULSE_AUDIO="none"
             fi
 
